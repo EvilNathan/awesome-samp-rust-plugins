@@ -35,10 +35,10 @@ gamemode Pawn lama jalan tanpa diubah).
 | [FileManager](https://github.com/EvilNathan/SA-MP-FileManager) | ✅ Rust, 19 native, path root-restricted |
 | Pawn.Raknet | ✅ Rust clean-room, 27 native/6 forward, BitStream penuh kecuali CSTRING (send/emulate/hook belum — ABI tanpa permukaan packet), 4 test (fork menunggu rate-limit) |
 | samp-precise-timers | ✅ Rust core (asli sudah Rust), 3 native persis .inc, presisi = tick server (fork menunggu rate-limit) |
-| PawnPlus | ⏳ |
+| [PawnPlus](https://github.com/EvilNathan/PawnPlus) | ✅ Rust clean-room subset, 998 native terdaftar/772 terimplementasi (string/variant/list/map/pool/iter/task/expr/math; 226 BELUM AMX-internal/regex/hook), 4 test |
 | PAWN memory access | ✅ Rust clean-room, 17 native heap cell bounds-checked (get_addr/amx_ptr belum — ABI tanpa alamat fisik), 3 test (repo baru menunggu rate-limit; asli BigETI forum/MPL) |
 | Native Fallback | ✅ Rust core dynamic natives, fallback 256+generik AMX_ERR_NOTFOUND, MapNative/NativeExists, 2+1 test (fork menunggu rate-limit) |
-| YSF | ⏳ |
+| [YSF](https://github.com/EvilNathan/YSF) | ✅ Rust clean-room subset, 329 native terdaftar/160 terimplementasi (server state, PlayerGangZone+forward, formatted messages; 169 BELUM getter core/packet), 4 test |
 | SKY | ✅ Rust clean-room subset core, 26 native, 5 test (packet-level state tercatat; fork repo menunggu rate-limit GitHub) |
 | [Pawn.Regex](https://github.com/EvilNathan/Pawn.Regex) | ✅ Rust, 16 native, mesin regex anti-ReDoS, 14 test |
 | pawn-scraper | ✅ Rust clean-room, 13 native, parser HTML + CSS selector subset + HTTP(S), 6 test (fork menunggu rate-limit GitHub) |
