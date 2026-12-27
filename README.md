@@ -28,7 +28,7 @@ gamemode Pawn lama jalan tanpa diubah).
 | [CrashDetect](https://github.com/EvilNathan/samp-plugin-crashdetect) | ✅ Rust core diagnostik, 9 test (file/line debug-info belum) |
 | Profiler | ⏳ |
 | [sscanf](https://github.com/EvilNathan/sscanf) | ✅ Rust clean-room, 26 native, 34/34 specifier, 24 test |
-| MySQL Plugin | ⏳ |
+| [MySQL](https://github.com/EvilNathan/SA-MP-MySQL) | ✅ Rust clean-room wire, 62 native/1 forward, 16 test (live MariaDB belum) |
 | [Streamer](https://github.com/EvilNathan/samp-streamer-plugin) | ✅ Rust clean-room, 209 native/17 forward, 18 test |
 | nativechecker | ⏳ |
 | FCNPC | ⏳ |
