@@ -88,3 +88,7 @@ gamemode Pawn lama jalan tanpa diubah).
 Setiap plugin adalah karya penulis aslinya; repository hasil porting
 mempertahankan credits dan licence asli plugin tersebut. Indeks ini hanya
 daftar pengelompokan.
+
+## Release server
+
+Paket server Fase 8 (Linux x86_64 + Windows + 53 .inc): [samp-server-rust v0.8.0](https://github.com/NathanKanaeru/samp-rust/releases/tag/v0.8.0) — repo server privat.
