@@ -8,7 +8,7 @@ asli bila memungkinkan, lengkap dengan README, credits penulis asli, dan
 licence aslinya), dikelompokkan dengan topic `samp-rust-plugin`.
 
 Daftar target berasal dari [open.mp Awesome](https://open.mp/id/docs/awesome)
-bagian Plugins + Client-Server Plugins + Crypto Plugins (49 plugin), ditambah
+bagian Plugins + Client-Server Plugins + Crypto Plugins (48 plugin), ditambah
 plugin buatan sendiri. Status di bawah diperbarui tiap plugin selesai diporting
 dan lulus QA penuh (ledger native/forward 100% teruji, backward compatible:
 gamemode Pawn lama jalan tanpa diubah).
