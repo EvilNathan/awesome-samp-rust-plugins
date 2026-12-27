@@ -39,14 +39,14 @@ gamemode Pawn lama jalan tanpa diubah).
 | PAWN memory access | ⏳ |
 | Native Fallback | ⏳ |
 | YSF | ⏳ |
-| SKY | ⏳ |
+| SKY | ✅ Rust clean-room subset core, 26 native, 5 test (packet-level state tercatat; fork repo menunggu rate-limit GitHub) |
 | [Pawn.Regex](https://github.com/EvilNathan/Pawn.Regex) | ✅ Rust, 16 native, mesin regex anti-ReDoS, 14 test |
-| pawn-scraper | ⏳ |
+| pawn-scraper | ✅ Rust clean-room, 13 native, parser HTML + CSS selector subset + HTTP(S), 6 test (fork menunggu rate-limit GitHub) |
 | [TOTP](https://github.com/EvilNathan/samp-plugin-totp) | ✅ Rust RFC6238 di crate crypto bersama |
-| DNS Plugin | ⏳ |
+| DNS Plugin | ✅ Rust clean-room, 2 native/2 forward async + PTR wire, 6 test (fork menunggu rate-limit GitHub) |
 | MapAndreas | ✅ Rust clean-room, 6 native heightmap .hmap (data tidak dibundel), 7 test (fork repo menunggu rate-limit GitHub) |
 | ColAndreas | ✅ Rust clean-room, 25 native raycast .col (cadb belum), 10 test (fork repo menunggu rate-limit GitHub) |
-| PathFinder | ⏳ |
+| PathFinder | ✅ Rust clean-room (GPS), 25 native A* + format node teks, 8 test (fork menunggu rate-limit GitHub) |
 | Custom Query Flood Check | ⏳ |
 | sampml | ⏳ |
 | TgConnector | ⏳ |
