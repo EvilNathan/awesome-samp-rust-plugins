@@ -17,7 +17,7 @@ gamemode Pawn lama jalan tanpa diubah).
 
 | Plugin | Status |
 |---|---|
-| samp-payment (QRIS/payment) | ⏳ antre porting Rust |
+| [samp-payment](https://github.com/EvilNathan/samp-payment) (QRIS/payment) | ✅ Rust, 34 native/10 forward, 78 test, QA ledger di repo (live sandbox Rust menunggu key) |
 | samp-discord-api | ⏳ antre porting Rust |
 
 ## Plugins (open.mp Awesome)
