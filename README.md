@@ -24,9 +24,9 @@ gamemode Pawn lama jalan tanpa diubah).
 
 | Plugin | Status |
 |---|---|
-| JIT | ✅ Rust core status: tanpa codegen, interpreter Rust (bench 191,9 jt instr/dtk), IsJITPresent=false jujur, 3 test (fork repo menunggu rate-limit GitHub) |
+| [JIT](https://github.com/EvilNathan/samp-plugin-jit) | ✅ Rust core status: tanpa codegen, interpreter Rust (bench 191,9 jt instr/dtk), IsJITPresent=false jujur, 3 test |
 | [CrashDetect](https://github.com/EvilNathan/samp-plugin-crashdetect) | ✅ Rust core diagnostik, 9 test (file/line debug-info belum) |
-| Profiler | ✅ Rust core, 0 native, config profile_*/call_graph persis asli, laporan html/xml/txt+dot, 3 test (fork menunggu rate-limit) |
+| [Profiler](https://github.com/EvilNathan/samp-plugin-profiler) | ✅ Rust core, 0 native, config profile_*/call_graph persis asli, laporan html/xml/txt+dot, 3 test |
 | [sscanf](https://github.com/EvilNathan/sscanf) | ✅ Rust clean-room, 26 native, 34/34 specifier, 24 test |
 | [MySQL](https://github.com/EvilNathan/SA-MP-MySQL) | ✅ Rust clean-room wire, 62 native/1 forward, 16 test (live MariaDB belum) |
 | [Streamer](https://github.com/EvilNathan/samp-streamer-plugin) | ✅ Rust clean-room, 209 native/17 forward, 18 test |
@@ -39,14 +39,14 @@ gamemode Pawn lama jalan tanpa diubah).
 | PAWN memory access | ✅ Rust clean-room, 17 native heap cell bounds-checked (get_addr/amx_ptr belum — ABI tanpa alamat fisik), 3 test (repo baru menunggu rate-limit; asli BigETI forum/MPL) |
 | Native Fallback | ✅ Rust core dynamic natives, fallback 256+generik AMX_ERR_NOTFOUND, MapNative/NativeExists, 2+1 test (fork menunggu rate-limit) |
 | [YSF](https://github.com/EvilNathan/YSF) | ✅ Rust clean-room subset, 329 native terdaftar/160 terimplementasi (server state, PlayerGangZone+forward, formatted messages; 169 BELUM getter core/packet), 4 test |
-| SKY | ✅ Rust clean-room subset core, 26 native, 5 test (packet-level state tercatat; fork repo menunggu rate-limit GitHub) |
+| [SKY](https://github.com/EvilNathan/SKY) | ✅ Rust clean-room subset core, 26 native, 5 test (packet-level state tercatat) |
 | [Pawn.Regex](https://github.com/EvilNathan/Pawn.Regex) | ✅ Rust, 16 native, mesin regex anti-ReDoS, 14 test |
-| pawn-scraper | ✅ Rust clean-room, 13 native, parser HTML + CSS selector subset + HTTP(S), 6 test (fork menunggu rate-limit GitHub) |
+| [pawn-scraper](https://github.com/EvilNathan/pawn-scraper) | ✅ Rust clean-room, 13 native, parser HTML + CSS selector subset + HTTP(S), 6 test |
 | [TOTP](https://github.com/EvilNathan/samp-plugin-totp) | ✅ Rust RFC6238 di crate crypto bersama |
-| DNS Plugin | ✅ Rust clean-room, 2 native/2 forward async + PTR wire, 6 test (fork menunggu rate-limit GitHub) |
-| MapAndreas | ✅ Rust clean-room, 6 native heightmap .hmap (data tidak dibundel), 7 test (fork repo menunggu rate-limit GitHub) |
-| ColAndreas | ✅ Rust clean-room, 25 native raycast .col (cadb belum), 10 test (fork repo menunggu rate-limit GitHub) |
-| PathFinder | ✅ Rust clean-room (GPS), 25 native A* + format node teks, 8 test (fork menunggu rate-limit GitHub) |
+| [DNS Plugin](https://github.com/EvilNathan/samp-dns-plugin) | ✅ Rust clean-room, 2 native/2 forward async + PTR wire, 6 test |
+| [MapAndreas](https://github.com/EvilNathan/samp-plugin-mapandreas) | ✅ Rust clean-room, 6 native heightmap .hmap (data tidak dibundel), 7 test |
+| [ColAndreas](https://github.com/EvilNathan/ColAndreas) | ✅ Rust clean-room, 25 native raycast .col (cadb belum), 10 test |
+| [PathFinder](https://github.com/EvilNathan/samp-gps-plugin) | ✅ Rust clean-room (GPS), 25 native A* + format node teks, 8 test |
 | [Custom Query Flood Check](https://github.com/EvilNathan/samp-custom-query-flood-check) | ✅ Rust clean-room, 0 native/1 forward OnQueryFloodCheck, hook core menggantikan flood gate bawaan, 3+1 test |
 | [sampml](https://github.com/EvilNathan/sampml) | ✅ Rust clean-room, .inc asli 0 native/0 forward, library SVM RBF+CV+dataset teks, 9 native SampML_* permukaan Rust-port (native asli tak terpublikasi/model dlib belum), 6 test |
 | [TgConnector](https://github.com/EvilNathan/tgconnector) | ✅ Rust clean-room, 36 native/4 forward, Telegram Bot API long-poll, 6 test mock (token live belum; proxy belum) |
@@ -79,9 +79,9 @@ gamemode Pawn lama jalan tanpa diubah).
 | Plugin | Status |
 |---|---|
 | [SyS' bcrypt](https://github.com/EvilNathan/samp-bcrypt) | ✅ Rust bcrypt async di crate crypto, 14 test |
-| lassir's bcrypt | ✅ Rust bcrypt_check/is_equal di crate crypto (fork repo menunggu rate-limit GitHub) |
+| [lassir's bcrypt](https://github.com/EvilNathan/bcrypt-samp) | ✅ Rust bcrypt_check/is_equal di crate crypto |
 | [samp-crypto](https://github.com/EvilNathan/samp-crypto) | ✅ Rust scrypt/argon2id/bcrypt PHC |
-| SHA512 | ✅ Rust SHA512/256/1 di crate crypto (repo baru menunggu rate-limit GitHub) |
+| [SHA512](https://github.com/EvilNathan/samp-sha512) | ✅ Rust SHA512/256/1 di crate crypto (repo baru, asli arsip zip forum) |
 
 ## Credits & Licence
 
