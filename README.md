@@ -1,0 +1,90 @@
+# Awesome SA-MP Rust Plugins
+
+Koleksi plugin SA-MP/open.mp yang ditulis ulang dalam Rust untuk
+[samp-server-rust](https://github.com/NathanKanaeru/samp-rust) — gamemode dan
+filterscript tetap Pawn, plugin-nya yang Rust. Setiap plugin adalah repository
+tersendiri di akun [EvilNathan](https://github.com/EvilNathan) (fork dari repo
+asli bila memungkinkan, lengkap dengan README, credits penulis asli, dan
+licence aslinya), dikelompokkan dengan topic `samp-rust-plugin`.
+
+Daftar target berasal dari [open.mp Awesome](https://open.mp/id/docs/awesome)
+bagian Plugins + Client-Server Plugins + Crypto Plugins (49 plugin), ditambah
+plugin buatan sendiri. Status di bawah diperbarui tiap plugin selesai diporting
+dan lulus QA penuh (ledger native/forward 100% teruji, backward compatible:
+gamemode Pawn lama jalan tanpa diubah).
+
+## Buatan sendiri
+
+| Plugin | Status |
+|---|---|
+| samp-payment (QRIS/payment) | ⏳ antre porting Rust |
+| samp-discord-api | ⏳ antre porting Rust |
+
+## Plugins (open.mp Awesome)
+
+| Plugin | Status |
+|---|---|
+| JIT | ⏳ |
+| CrashDetect | ⏳ |
+| Profiler | ⏳ |
+| sscanf | ⏳ |
+| MySQL Plugin | ⏳ |
+| Streamer Plugin | ⏳ |
+| nativechecker | ⏳ |
+| FCNPC | ⏳ |
+| FileManager | ⏳ |
+| Pawn.Raknet | ⏳ |
+| samp-precise-timers | ⏳ |
+| PawnPlus | ⏳ |
+| PAWN memory access | ⏳ |
+| Native Fallback | ⏳ |
+| YSF | ⏳ |
+| SKY | ⏳ |
+| Pawn.Regex | ⏳ |
+| pawn-scraper | ⏳ |
+| TOTP | ⏳ |
+| DNS Plugin | ⏳ |
+| MapAndreas | ⏳ |
+| ColAndreas | ⏳ |
+| PathFinder | ⏳ |
+| Custom Query Flood Check | ⏳ |
+| sampml | ⏳ |
+| TgConnector | ⏳ |
+| Discord connector | ⏳ |
+| TSConnector | ⏳ |
+| IRC Plugin | ⏳ |
+| pawn-requests | ⏳ |
+| pawn-redis | ⏳ |
+| Chrono | ⏳ |
+| rustext | ⏳ |
+| Advanced SA NickName | ⏳ |
+| SAMPSON | ⏳ |
+| samp-chatbot | ⏳ |
+| SAMP BitStream Crash Fix | ⏳ |
+| pawn-json | ⏳ |
+
+## Client-Server Plugins
+
+| Plugin | Status |
+|---|---|
+| SA-MP+ | ⏳ |
+| CHandling | ⏳ |
+| SAMPVOICE | ⏳ |
+| KeyListener | ⏳ |
+| SAMP CEF | ⏳ |
+| SAMP_AC_v2 | ⏳ |
+
+## Crypto Plugins
+
+| Plugin | Status |
+|---|---|
+| SyS' bcrypt Plugin | ⏳ |
+| lassir's bcrypt Plugin | ⏳ |
+| samp-crypto | ⏳ |
+| SHA512 | ⏳ |
+
+## Credits & Licence
+
+Setiap plugin adalah karya penulis aslinya; repository hasil porting
+mempertahankan credits dan licence asli plugin tersebut. Indeks ini hanya
+daftar pengelompokan.
