@@ -44,8 +44,8 @@ gamemode Pawn lama jalan tanpa diubah).
 | pawn-scraper | ⏳ |
 | [TOTP](https://github.com/EvilNathan/samp-plugin-totp) | ✅ Rust RFC6238 di crate crypto bersama |
 | DNS Plugin | ⏳ |
-| MapAndreas | ⏳ |
-| ColAndreas | ⏳ |
+| MapAndreas | ✅ Rust clean-room, 6 native heightmap .hmap (data tidak dibundel), 7 test (fork repo menunggu rate-limit GitHub) |
+| ColAndreas | ✅ Rust clean-room, 25 native raycast .col (cadb belum), 10 test (fork repo menunggu rate-limit GitHub) |
 | PathFinder | ⏳ |
 | Custom Query Flood Check | ⏳ |
 | sampml | ⏳ |
