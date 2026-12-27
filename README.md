@@ -47,8 +47,8 @@ gamemode Pawn lama jalan tanpa diubah).
 | MapAndreas | ✅ Rust clean-room, 6 native heightmap .hmap (data tidak dibundel), 7 test (fork repo menunggu rate-limit GitHub) |
 | ColAndreas | ✅ Rust clean-room, 25 native raycast .col (cadb belum), 10 test (fork repo menunggu rate-limit GitHub) |
 | PathFinder | ✅ Rust clean-room (GPS), 25 native A* + format node teks, 8 test (fork menunggu rate-limit GitHub) |
-| Custom Query Flood Check | ⏳ |
-| sampml | ⏳ |
+| [Custom Query Flood Check](https://github.com/EvilNathan/samp-custom-query-flood-check) | ✅ Rust clean-room, 0 native/1 forward OnQueryFloodCheck, hook core menggantikan flood gate bawaan, 3+1 test |
+| [sampml](https://github.com/EvilNathan/sampml) | ✅ Rust clean-room, .inc asli 0 native/0 forward, library SVM RBF+CV+dataset teks, 9 native SampML_* permukaan Rust-port (native asli tak terpublikasi/model dlib belum), 6 test |
 | [TgConnector](https://github.com/EvilNathan/tgconnector) | ✅ Rust clean-room, 36 native/4 forward, Telegram Bot API long-poll, 6 test mock (token live belum; proxy belum) |
 | [Discord connector](https://github.com/EvilNathan/samp-discord-connector) | ✅ Rust, 122 native/17 forward subset persis samp-discord-api (wrapper), 3 test (token live belum) |
 | [TSConnector](https://github.com/EvilNathan/samp-tsconnector) | ✅ Rust clean-room, 44 native/17 forward, TeamSpeak ServerQuery + cache, 6 test mock (server live belum) |
@@ -59,8 +59,8 @@ gamemode Pawn lama jalan tanpa diubah).
 | rustext | ⏳ |
 | Advanced SA NickName | ⏳ |
 | SAMPSON | ⏳ |
-| samp-chatbot | ⏳ |
-| SAMP BitStream Crash Fix | ⏳ |
+| [samp-chatbot](https://github.com/EvilNathan/samp-chatbot) | ✅ Rust clean-room, 11 native/2 forward OpenAI-compatible async+memory, mock lokal teruji (live provider/key belum), 5 test |
+| [SAMP BitStream Crash Fix](https://github.com/EvilNathan/samp-bscrashfix) | ✅ Rust core, 0 native/0 forward, overrun ReadBits/Read/ReadBool tertutup + DynStr pra-alokasi, 4 test malformed |
 | pawn-json | ⏳ |
 
 ## Client-Server Plugins
