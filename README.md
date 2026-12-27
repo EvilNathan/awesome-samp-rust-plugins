@@ -31,13 +31,13 @@ gamemode Pawn lama jalan tanpa diubah).
 | [MySQL](https://github.com/EvilNathan/SA-MP-MySQL) | ✅ Rust clean-room wire, 62 native/1 forward, 16 test (live MariaDB belum) |
 | [Streamer](https://github.com/EvilNathan/samp-streamer-plugin) | ✅ Rust clean-room, 209 native/17 forward, 18 test |
 | nativechecker | ✅ Rust core selalu aktif, log native tak terdaftar saat load, 2 test (fork menunggu rate-limit) |
-| FCNPC | ⏳ |
+| FCNPC | ✅ Rust clean-room, 179 native/24 forward di atas NPC core (17 BELUM node/collision/tablist; NPC belum terlihat client — ABI tanpa permukaan NPC), 4 test (fork repo menunggu rate-limit GitHub) |
 | [FileManager](https://github.com/EvilNathan/SA-MP-FileManager) | ✅ Rust, 19 native, path root-restricted |
-| Pawn.Raknet | ⏳ |
+| Pawn.Raknet | ✅ Rust clean-room, 27 native/6 forward, BitStream penuh kecuali CSTRING (send/emulate/hook belum — ABI tanpa permukaan packet), 4 test (fork menunggu rate-limit) |
 | samp-precise-timers | ✅ Rust core (asli sudah Rust), 3 native persis .inc, presisi = tick server (fork menunggu rate-limit) |
 | PawnPlus | ⏳ |
-| PAWN memory access | ⏳ |
-| Native Fallback | ⏳ |
+| PAWN memory access | ✅ Rust clean-room, 17 native heap cell bounds-checked (get_addr/amx_ptr belum — ABI tanpa alamat fisik), 3 test (repo baru menunggu rate-limit; asli BigETI forum/MPL) |
+| Native Fallback | ✅ Rust core dynamic natives, fallback 256+generik AMX_ERR_NOTFOUND, MapNative/NativeExists, 2+1 test (fork menunggu rate-limit) |
 | YSF | ⏳ |
 | SKY | ✅ Rust clean-room subset core, 26 native, 5 test (packet-level state tercatat; fork repo menunggu rate-limit GitHub) |
 | [Pawn.Regex](https://github.com/EvilNathan/Pawn.Regex) | ✅ Rust, 16 native, mesin regex anti-ReDoS, 14 test |
