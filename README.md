@@ -29,7 +29,7 @@ gamemode Pawn lama jalan tanpa diubah).
 | Profiler | ⏳ |
 | [sscanf](https://github.com/EvilNathan/sscanf) | ✅ Rust clean-room, 26 native, 34/34 specifier, 24 test |
 | MySQL Plugin | ⏳ |
-| Streamer Plugin | ⏳ |
+| [Streamer](https://github.com/EvilNathan/samp-streamer-plugin) | ✅ Rust clean-room, 209 native/17 forward, 18 test |
 | nativechecker | ⏳ |
 | FCNPC | ⏳ |
 | FileManager | ⏳ |
