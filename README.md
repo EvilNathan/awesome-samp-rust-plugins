@@ -53,15 +53,15 @@ gamemode Pawn lama jalan tanpa diubah).
 | [Discord connector](https://github.com/EvilNathan/samp-discord-connector) | ✅ Rust, 122 native/17 forward subset persis samp-discord-api (wrapper), 3 test (token live belum) |
 | [TSConnector](https://github.com/EvilNathan/samp-tsconnector) | ✅ Rust clean-room, 44 native/17 forward, TeamSpeak ServerQuery + cache, 6 test mock (server live belum) |
 | [IRC Plugin](https://github.com/EvilNathan/samp-irc-plugin) | ✅ Rust clean-room, 24 native/21 forward, multi-bot TCP/TLS + grup, 4 test mock (network live belum) |
-| pawn-requests | ⏳ |
+| pawn-requests | ✅ Rust clean-room, 37 native/2 forward HTTP(S) async + WebSocket RFC6455 + Json*, mock lokal teruji, 6 test (fork menunggu rate-limit GitHub) |
 | [pawn-redis](https://github.com/EvilNathan/pawn-redis) | ✅ Rust, 21 native RESP2, pub/sub mock-tested |
-| Chrono | ⏳ |
-| rustext | ⏳ |
-| Advanced SA NickName | ⏳ |
-| SAMPSON | ⏳ |
+| Chrono | ✅ Rust clean-room, 5 native format/parse UTC + duration, vektor README persis, 5 test (fork menunggu rate-limit) |
+| rustext | ✅ Rust clean-room, 6 native, konversi CP1251 eksplisit (hook paket RakNet + tabel per-tipe belum — ABI/dok), 2 test (fork menunggu rate-limit) |
+| Advanced SA NickName | ✅ Rust clean-room, 6 native, ASAN_Config.ini default asli, validasi regex/panjang/berulang/spasi, 4 test (fork menunggu rate-limit) |
+| SAMPSON | ✅ Rust clean-room, 16 native JSON path-delimiter (packed belum — ABI), 2 test (fork menunggu rate-limit) |
 | [samp-chatbot](https://github.com/EvilNathan/samp-chatbot) | ✅ Rust clean-room, 11 native/2 forward OpenAI-compatible async+memory, mock lokal teruji (live provider/key belum), 5 test |
 | [SAMP BitStream Crash Fix](https://github.com/EvilNathan/samp-bscrashfix) | ✅ Rust core, 0 native/0 forward, overrun ReadBits/Read/ReadBool tertutup + DynStr pra-alokasi, 4 test malformed |
-| pawn-json | ⏳ |
+| pawn-json | ✅ Rust clean-room, 43 native parser JSON penuh + pretty + file, 5 test (fork menunggu rate-limit) |
 
 ## Client-Server Plugins
 
