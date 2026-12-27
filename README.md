@@ -49,10 +49,10 @@ gamemode Pawn lama jalan tanpa diubah).
 | PathFinder | ✅ Rust clean-room (GPS), 25 native A* + format node teks, 8 test (fork menunggu rate-limit GitHub) |
 | Custom Query Flood Check | ⏳ |
 | sampml | ⏳ |
-| TgConnector | ⏳ |
-| Discord connector | ⏳ |
-| TSConnector | ⏳ |
-| IRC Plugin | ⏳ |
+| [TgConnector](https://github.com/EvilNathan/tgconnector) | ✅ Rust clean-room, 36 native/4 forward, Telegram Bot API long-poll, 6 test mock (token live belum; proxy belum) |
+| [Discord connector](https://github.com/EvilNathan/samp-discord-connector) | ✅ Rust, 122 native/17 forward subset persis samp-discord-api (wrapper), 3 test (token live belum) |
+| [TSConnector](https://github.com/EvilNathan/samp-tsconnector) | ✅ Rust clean-room, 44 native/17 forward, TeamSpeak ServerQuery + cache, 6 test mock (server live belum) |
+| [IRC Plugin](https://github.com/EvilNathan/samp-irc-plugin) | ✅ Rust clean-room, 24 native/21 forward, multi-bot TCP/TLS + grup, 4 test mock (network live belum) |
 | pawn-requests | ⏳ |
 | [pawn-redis](https://github.com/EvilNathan/pawn-redis) | ✅ Rust, 21 native RESP2, pub/sub mock-tested |
 | Chrono | ⏳ |
