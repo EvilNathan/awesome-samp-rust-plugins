@@ -70,9 +70,9 @@ gamemode Pawn lama jalan tanpa diubah).
 | SA-MP+ | ⏳ |
 | CHandling | ⏳ |
 | SAMPVOICE | ⏳ |
-| KeyListener | ⏳ |
-| SAMP CEF | ⏳ |
-| SAMP_AC_v2 | ⏳ |
+| KeyListener | ✅ Rust sisi server clean-room, 0 native/2 forward OnPlayerKeyDown/Up, 4 test (key hook client belum — forward tak terpicu client nyata; fork repo menunggu rate-limit GitHub) |
+| SAMP CEF | ✅ Rust sisi server clean-room, 16 native/2 forward, state browser/subscribe/emit, 5 test (browser client/Chromium belum, tidak dibundel; fork repo menunggu rate-limit GitHub) |
+| SAMP_AC_v2 | ✅ Rust sisi server clean-room, 6 gateway native/25 makro/10 forward AC_On*, 5 test (anti-cheat client belum seluruhnya; fork repo menunggu rate-limit GitHub) |
 
 ## Crypto Plugins
 
