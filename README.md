@@ -24,17 +24,17 @@ gamemode Pawn lama jalan tanpa diubah).
 
 | Plugin | Status |
 |---|---|
-| JIT | ⏳ |
+| JIT | ✅ Rust core status: tanpa codegen, interpreter Rust (bench 191,9 jt instr/dtk), IsJITPresent=false jujur, 3 test (fork repo menunggu rate-limit GitHub) |
 | [CrashDetect](https://github.com/EvilNathan/samp-plugin-crashdetect) | ✅ Rust core diagnostik, 9 test (file/line debug-info belum) |
-| Profiler | ⏳ |
+| Profiler | ✅ Rust core, 0 native, config profile_*/call_graph persis asli, laporan html/xml/txt+dot, 3 test (fork menunggu rate-limit) |
 | [sscanf](https://github.com/EvilNathan/sscanf) | ✅ Rust clean-room, 26 native, 34/34 specifier, 24 test |
 | [MySQL](https://github.com/EvilNathan/SA-MP-MySQL) | ✅ Rust clean-room wire, 62 native/1 forward, 16 test (live MariaDB belum) |
 | [Streamer](https://github.com/EvilNathan/samp-streamer-plugin) | ✅ Rust clean-room, 209 native/17 forward, 18 test |
-| nativechecker | ⏳ |
+| nativechecker | ✅ Rust core selalu aktif, log native tak terdaftar saat load, 2 test (fork menunggu rate-limit) |
 | FCNPC | ⏳ |
 | [FileManager](https://github.com/EvilNathan/SA-MP-FileManager) | ✅ Rust, 19 native, path root-restricted |
 | Pawn.Raknet | ⏳ |
-| samp-precise-timers | ⏳ |
+| samp-precise-timers | ✅ Rust core (asli sudah Rust), 3 native persis .inc, presisi = tick server (fork menunggu rate-limit) |
 | PawnPlus | ⏳ |
 | PAWN memory access | ⏳ |
 | Native Fallback | ⏳ |
