@@ -67,9 +67,9 @@ gamemode Pawn lama jalan tanpa diubah).
 
 | Plugin | Status |
 |---|---|
-| SA-MP+ | ⏳ |
-| CHandling | ⏳ |
-| SAMPVOICE | ⏳ |
+| SA-MP+ | ✅ Rust sisi server clean-room, 35 native/11 forward, checkpoint+frozen efek core, 5 test (client ASI + event client belum; IsUsingSAMPP jujur false; fork repo menunggu rate-limit GitHub) |
+| CHandling | ✅ Rust sisi server clean-room, 14 native/0 forward, state handling model/vehicle tervalidasi, 4 test (client ASI + default handling.cfg belum; fork repo menunggu rate-limit GitHub) |
+| SAMPVOICE | ✅ Rust sisi server clean-room, 37 native/0 forward, state stream/listener/speaker/effect, 5 test (transport audio client belum, gerbang pemilik; fork repo menunggu rate-limit GitHub) |
 | KeyListener | ✅ Rust sisi server clean-room, 0 native/2 forward OnPlayerKeyDown/Up, 4 test (key hook client belum — forward tak terpicu client nyata; fork repo menunggu rate-limit GitHub) |
 | SAMP CEF | ✅ Rust sisi server clean-room, 16 native/2 forward, state browser/subscribe/emit, 5 test (browser client/Chromium belum, tidak dibundel; fork repo menunggu rate-limit GitHub) |
 | SAMP_AC_v2 | ✅ Rust sisi server clean-room, 6 gateway native/25 makro/10 forward AC_On*, 5 test (anti-cheat client belum seluruhnya; fork repo menunggu rate-limit GitHub) |
