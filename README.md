@@ -32,7 +32,7 @@ gamemode Pawn lama jalan tanpa diubah).
 | [Streamer](https://github.com/EvilNathan/samp-streamer-plugin) | ✅ Rust clean-room, 209 native/17 forward, 18 test |
 | nativechecker | ⏳ |
 | FCNPC | ⏳ |
-| FileManager | ⏳ |
+| [FileManager](https://github.com/EvilNathan/SA-MP-FileManager) | ✅ Rust, 19 native, path root-restricted |
 | Pawn.Raknet | ⏳ |
 | samp-precise-timers | ⏳ |
 | PawnPlus | ⏳ |
@@ -40,9 +40,9 @@ gamemode Pawn lama jalan tanpa diubah).
 | Native Fallback | ⏳ |
 | YSF | ⏳ |
 | SKY | ⏳ |
-| Pawn.Regex | ⏳ |
+| [Pawn.Regex](https://github.com/EvilNathan/Pawn.Regex) | ✅ Rust, 16 native, mesin regex anti-ReDoS, 14 test |
 | pawn-scraper | ⏳ |
-| TOTP | ⏳ |
+| [TOTP](https://github.com/EvilNathan/samp-plugin-totp) | ✅ Rust RFC6238 di crate crypto bersama |
 | DNS Plugin | ⏳ |
 | MapAndreas | ⏳ |
 | ColAndreas | ⏳ |
@@ -54,7 +54,7 @@ gamemode Pawn lama jalan tanpa diubah).
 | TSConnector | ⏳ |
 | IRC Plugin | ⏳ |
 | pawn-requests | ⏳ |
-| pawn-redis | ⏳ |
+| [pawn-redis](https://github.com/EvilNathan/pawn-redis) | ✅ Rust, 21 native RESP2, pub/sub mock-tested |
 | Chrono | ⏳ |
 | rustext | ⏳ |
 | Advanced SA NickName | ⏳ |
@@ -78,10 +78,10 @@ gamemode Pawn lama jalan tanpa diubah).
 
 | Plugin | Status |
 |---|---|
-| SyS' bcrypt Plugin | ⏳ |
-| lassir's bcrypt Plugin | ⏳ |
-| samp-crypto | ⏳ |
-| SHA512 | ⏳ |
+| [SyS' bcrypt](https://github.com/EvilNathan/samp-bcrypt) | ✅ Rust bcrypt async di crate crypto, 14 test |
+| lassir's bcrypt | ✅ Rust bcrypt_check/is_equal di crate crypto (fork repo menunggu rate-limit GitHub) |
+| [samp-crypto](https://github.com/EvilNathan/samp-crypto) | ✅ Rust scrypt/argon2id/bcrypt PHC |
+| SHA512 | ✅ Rust SHA512/256/1 di crate crypto (repo baru menunggu rate-limit GitHub) |
 
 ## Credits & Licence
 
