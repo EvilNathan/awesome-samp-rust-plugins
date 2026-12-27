@@ -30,14 +30,14 @@ gamemode Pawn lama jalan tanpa diubah).
 | [sscanf](https://github.com/EvilNathan/sscanf) | ✅ Rust clean-room, 26 native, 34/34 specifier, 24 test |
 | [MySQL](https://github.com/EvilNathan/SA-MP-MySQL) | ✅ Rust clean-room wire, 62 native/1 forward, 16 test (live MariaDB belum) |
 | [Streamer](https://github.com/EvilNathan/samp-streamer-plugin) | ✅ Rust clean-room, 209 native/17 forward, 18 test |
-| nativechecker | ✅ Rust core selalu aktif, log native tak terdaftar saat load, 2 test (fork menunggu rate-limit) |
-| FCNPC | ✅ Rust clean-room, 179 native/24 forward di atas NPC core (17 BELUM node/collision/tablist; NPC belum terlihat client — ABI tanpa permukaan NPC), 4 test (fork repo menunggu rate-limit GitHub) |
+| [nativechecker](https://github.com/EvilNathan/Nativechecker) | ✅ Rust core selalu aktif, log native tak terdaftar saat load, 2 test |
+| [FCNPC](https://github.com/EvilNathan/FCNPC) | ✅ Rust clean-room, 179 native/24 forward di atas NPC core (17 BELUM node/collision/tablist; NPC belum terlihat client — ABI tanpa permukaan NPC), 4 test |
 | [FileManager](https://github.com/EvilNathan/SA-MP-FileManager) | ✅ Rust, 19 native, path root-restricted |
-| Pawn.Raknet | ✅ Rust clean-room, 27 native/6 forward, BitStream penuh kecuali CSTRING (send/emulate/hook belum — ABI tanpa permukaan packet), 4 test (fork menunggu rate-limit) |
-| samp-precise-timers | ✅ Rust core (asli sudah Rust), 3 native persis .inc, presisi = tick server (fork menunggu rate-limit) |
+| [Pawn.Raknet](https://github.com/EvilNathan/Pawn.RakNet) | ✅ Rust clean-room, 27 native/6 forward, BitStream penuh kecuali CSTRING (send/emulate/hook belum — ABI tanpa permukaan packet), 4 test |
+| [samp-precise-timers](https://github.com/EvilNathan/samp-precise-timers) | ✅ Rust core (asli sudah Rust), 3 native persis .inc, presisi = tick server |
 | [PawnPlus](https://github.com/EvilNathan/PawnPlus) | ✅ Rust clean-room subset, 998 native terdaftar/772 terimplementasi (string/variant/list/map/pool/iter/task/expr/math; 226 BELUM AMX-internal/regex/hook), 4 test |
-| PAWN memory access | ✅ Rust clean-room, 17 native heap cell bounds-checked (get_addr/amx_ptr belum — ABI tanpa alamat fisik), 3 test (repo baru menunggu rate-limit; asli BigETI forum/MPL) |
-| Native Fallback | ✅ Rust core dynamic natives, fallback 256+generik AMX_ERR_NOTFOUND, MapNative/NativeExists, 2+1 test (fork menunggu rate-limit) |
+| [PAWN memory access](https://github.com/EvilNathan/pawn-memory-access) | ✅ Rust clean-room, 17 native heap cell bounds-checked (get_addr/amx_ptr belum — ABI tanpa alamat fisik), 3 test (repo baru; asli BigETI forum/MPL) |
+| [Native Fallback](https://github.com/EvilNathan/NativeFallback) | ✅ Rust core dynamic natives, fallback 256+generik AMX_ERR_NOTFOUND, MapNative/NativeExists, 2+1 test |
 | [YSF](https://github.com/EvilNathan/YSF) | ✅ Rust clean-room subset, 329 native terdaftar/160 terimplementasi (server state, PlayerGangZone+forward, formatted messages; 169 BELUM getter core/packet), 4 test |
 | [SKY](https://github.com/EvilNathan/SKY) | ✅ Rust clean-room subset core, 26 native, 5 test (packet-level state tercatat) |
 | [Pawn.Regex](https://github.com/EvilNathan/Pawn.Regex) | ✅ Rust, 16 native, mesin regex anti-ReDoS, 14 test |
@@ -53,11 +53,11 @@ gamemode Pawn lama jalan tanpa diubah).
 | [Discord connector](https://github.com/EvilNathan/samp-discord-connector) | ✅ Rust, 122 native/17 forward subset persis samp-discord-api (wrapper), 3 test (token live belum) |
 | [TSConnector](https://github.com/EvilNathan/samp-tsconnector) | ✅ Rust clean-room, 44 native/17 forward, TeamSpeak ServerQuery + cache, 6 test mock (server live belum) |
 | [IRC Plugin](https://github.com/EvilNathan/samp-irc-plugin) | ✅ Rust clean-room, 24 native/21 forward, multi-bot TCP/TLS + grup, 4 test mock (network live belum) |
-| pawn-requests | ✅ Rust clean-room, 37 native/2 forward HTTP(S) async + WebSocket RFC6455 + Json*, mock lokal teruji, 6 test (fork menunggu rate-limit GitHub) |
+| [pawn-requests](https://github.com/EvilNathan/pawn-requests) | ✅ Rust clean-room, 37 native/2 forward HTTP(S) async + WebSocket RFC6455 + Json*, mock lokal teruji, 6 test |
 | [pawn-redis](https://github.com/EvilNathan/pawn-redis) | ✅ Rust, 21 native RESP2, pub/sub mock-tested |
-| Chrono | ✅ Rust clean-room, 5 native format/parse UTC + duration, vektor README persis, 5 test (fork menunggu rate-limit) |
-| rustext | ✅ Rust clean-room, 6 native, konversi CP1251 eksplisit (hook paket RakNet + tabel per-tipe belum — ABI/dok), 2 test (fork menunggu rate-limit) |
-| Advanced SA NickName | ✅ Rust clean-room, 6 native, ASAN_Config.ini default asli, validasi regex/panjang/berulang/spasi, 4 test (fork menunggu rate-limit) |
+| [Chrono](https://github.com/EvilNathan/pawn-chrono) | ✅ Rust clean-room, 5 native format/parse UTC + duration, vektor README persis, 5 test |
+| [rustext](https://github.com/EvilNathan/rustext) | ✅ Rust clean-room, 6 native, konversi CP1251 eksplisit (hook paket RakNet + tabel per-tipe belum — ABI/dok), 2 test |
+| [Advanced SA NickName](https://github.com/EvilNathan/Advanced-SA-NickName) | ✅ Rust clean-room, 6 native, ASAN_Config.ini default asli, validasi regex/panjang/berulang/spasi, 4 test |
 | SAMPSON | ✅ Rust clean-room, 16 native JSON path-delimiter (packed belum — ABI), 2 test (fork menunggu rate-limit) |
 | [samp-chatbot](https://github.com/EvilNathan/samp-chatbot) | ✅ Rust clean-room, 11 native/2 forward OpenAI-compatible async+memory, mock lokal teruji (live provider/key belum), 5 test |
 | [SAMP BitStream Crash Fix](https://github.com/EvilNathan/samp-bscrashfix) | ✅ Rust core, 0 native/0 forward, overrun ReadBits/Read/ReadBool tertutup + DynStr pra-alokasi, 4 test malformed |
