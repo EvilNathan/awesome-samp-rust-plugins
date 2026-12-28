@@ -58,21 +58,21 @@ gamemode Pawn lama jalan tanpa diubah).
 | [Chrono](https://github.com/EvilNathan/pawn-chrono) | ✅ Rust clean-room, 5 native format/parse UTC + duration, vektor README persis, 5 test |
 | [rustext](https://github.com/EvilNathan/rustext) | ✅ Rust clean-room, 6 native, konversi CP1251 eksplisit (hook paket RakNet + tabel per-tipe belum — ABI/dok), 2 test |
 | [Advanced SA NickName](https://github.com/EvilNathan/Advanced-SA-NickName) | ✅ Rust clean-room, 6 native, ASAN_Config.ini default asli, validasi regex/panjang/berulang/spasi, 4 test |
-| SAMPSON | ✅ Rust clean-room, 16 native JSON path-delimiter (packed belum — ABI), 2 test (fork menunggu rate-limit) |
+| [SAMPSON](https://github.com/EvilNathan/SAMPSON) | ✅ Rust clean-room, 16 native JSON path-delimiter (packed belum — ABI), 2 test |
 | [samp-chatbot](https://github.com/EvilNathan/samp-chatbot) | ✅ Rust clean-room, 11 native/2 forward OpenAI-compatible async+memory, mock lokal teruji (live provider/key belum), 5 test |
 | [SAMP BitStream Crash Fix](https://github.com/EvilNathan/samp-bscrashfix) | ✅ Rust core, 0 native/0 forward, overrun ReadBits/Read/ReadBool tertutup + DynStr pra-alokasi, 4 test malformed |
-| pawn-json | ✅ Rust clean-room, 43 native parser JSON penuh + pretty + file, 5 test (fork menunggu rate-limit) |
+| [pawn-json](https://github.com/EvilNathan/pawn-json) | ✅ Rust clean-room, 43 native parser JSON penuh + pretty + file, 5 test |
 
 ## Client-Server Plugins
 
 | Plugin | Status |
 |---|---|
-| SA-MP+ | ✅ Rust sisi server clean-room, 35 native/11 forward, checkpoint+frozen efek core, 5 test (client ASI + event client belum; IsUsingSAMPP jujur false; fork repo menunggu rate-limit GitHub) |
-| CHandling | ✅ Rust sisi server clean-room, 14 native/0 forward, state handling model/vehicle tervalidasi, 4 test (client ASI + default handling.cfg belum; fork repo menunggu rate-limit GitHub) |
-| SAMPVOICE | ✅ Rust sisi server clean-room, 37 native/0 forward, state stream/listener/speaker/effect, 5 test (transport audio client belum, gerbang pemilik; fork repo menunggu rate-limit GitHub) |
-| KeyListener | ✅ Rust sisi server clean-room, 0 native/2 forward OnPlayerKeyDown/Up, 4 test (key hook client belum — forward tak terpicu client nyata; fork repo menunggu rate-limit GitHub) |
-| SAMP CEF | ✅ Rust sisi server clean-room, 16 native/2 forward, state browser/subscribe/emit, 5 test (browser client/Chromium belum, tidak dibundel; fork repo menunggu rate-limit GitHub) |
-| SAMP_AC_v2 | ✅ Rust sisi server clean-room, 6 gateway native/25 makro/10 forward AC_On*, 5 test (anti-cheat client belum seluruhnya; fork repo menunggu rate-limit GitHub) |
+| [SA-MP+](https://github.com/EvilNathan/SA-MP-Plus) | ✅ Rust sisi server clean-room, 35 native/11 forward, checkpoint+frozen efek core, 5 test (client ASI + event client belum; IsUsingSAMPP jujur false) |
+| [CHandling](https://github.com/EvilNathan/chandling-svr) | ✅ Rust sisi server clean-room, 14 native/0 forward, state handling model/vehicle tervalidasi, 4 test (client ASI + default handling.cfg belum) |
+| [SAMPVOICE](https://github.com/EvilNathan/sampvoice) | ✅ Rust sisi server clean-room, 37 native/0 forward, state stream/listener/speaker/effect, 5 test (transport audio client belum, gerbang pemilik) |
+| [KeyListener](https://github.com/EvilNathan/keylistener) | ✅ Rust sisi server clean-room, 0 native/2 forward OnPlayerKeyDown/Up, 4 test (key hook client belum — forward tak terpicu client nyata) |
+| [SAMP CEF](https://github.com/EvilNathan/samp-cef) | ✅ Rust sisi server clean-room, 16 native/2 forward, state browser/subscribe/emit, 5 test (browser client/Chromium belum, tidak dibundel) |
+| [SAMP_AC_v2](https://github.com/EvilNathan/SAMP_AC_v2) | ✅ Rust sisi server clean-room, 6 gateway native/25 makro/10 forward AC_On*, 5 test (anti-cheat client belum seluruhnya) |
 
 ## Crypto Plugins
 
