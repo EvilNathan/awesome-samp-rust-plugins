@@ -63,7 +63,6 @@ gamemode Pawn lama jalan tanpa diubah).
 | [samp-chatbot](https://github.com/EvilNathan/samp-chatbot) | ✅ Rust clean-room, 11 native/2 forward OpenAI-compatible async+memory, mock lokal teruji (live provider/key belum), 5 test |
 | [SAMP BitStream Crash Fix](https://github.com/EvilNathan/samp-bscrashfix) | ✅ Rust core, 0 native/0 forward, overrun ReadBits/Read/ReadBool tertutup + DynStr pra-alokasi, 4 test malformed |
 | [pawn-json](https://github.com/EvilNathan/pawn-json) | ✅ Rust clean-room, 43 native parser JSON penuh + pretty + file, 5 test |
-
 | [samp-textdraw-streamer](https://github.com/EvilNathan/samp-textdraw-streamer) | ✅ Rust, 94 native/3 forward v2.0.4 + 44 native/3 forward API lama v1.6.2, materialisasi pool asli 2048/256 saat show, 4 test + gamemode uji 15/15 + gate gamemode nyata (pemain nyata visual belum) |
 
 ## Client-Server Plugins
