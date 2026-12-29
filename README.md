@@ -1,7 +1,7 @@
 # Awesome SA-MP Rust Plugins
 
 Koleksi plugin SA-MP/open.mp yang ditulis ulang dalam Rust untuk
-[samp-server-rust](https://github.com/NathanKanaeru/samp-rust) — gamemode dan
+[samp-server-rust](https://github.com/EvilNathan/samp-rust) — gamemode dan
 filterscript tetap Pawn, plugin-nya yang Rust. Setiap plugin adalah repository
 tersendiri di akun [EvilNathan](https://github.com/EvilNathan) (fork dari repo
 asli bila memungkinkan, lengkap dengan README, credits penulis asli, dan
@@ -9,7 +9,8 @@ licence aslinya), dikelompokkan dengan topic `samp-rust-plugin`.
 
 Daftar target berasal dari [open.mp Awesome](https://open.mp/id/docs/awesome)
 bagian Plugins + Client-Server Plugins + Crypto Plugins (48 plugin), ditambah
-plugin buatan sendiri. Status di bawah diperbarui tiap plugin selesai diporting
+plugin buatan sendiri dan samp-textdraw-streamer (di luar Awesome, dipakai
+gamemode nyata) — total 51 plugin Rust. Status di bawah diperbarui tiap plugin selesai diporting
 dan lulus QA penuh (ledger native/forward 100% teruji, backward compatible:
 gamemode Pawn lama jalan tanpa diubah).
 
@@ -63,6 +64,8 @@ gamemode Pawn lama jalan tanpa diubah).
 | [SAMP BitStream Crash Fix](https://github.com/EvilNathan/samp-bscrashfix) | ✅ Rust core, 0 native/0 forward, overrun ReadBits/Read/ReadBool tertutup + DynStr pra-alokasi, 4 test malformed |
 | [pawn-json](https://github.com/EvilNathan/pawn-json) | ✅ Rust clean-room, 43 native parser JSON penuh + pretty + file, 5 test |
 
+| [samp-textdraw-streamer](https://github.com/EvilNathan/samp-textdraw-streamer) | ✅ Rust, 94 native/3 forward v2.0.4 + 44 native/3 forward API lama v1.6.2, materialisasi pool asli 2048/256 saat show, 4 test + gamemode uji 15/15 + gate gamemode nyata (pemain nyata visual belum) |
+
 ## Client-Server Plugins
 
 | Plugin | Status |
@@ -91,4 +94,4 @@ daftar pengelompokan.
 
 ## Release server
 
-Paket server Fase 8 (Linux x86_64 + Windows + 53 .inc): [samp-server-rust v0.8.1](https://github.com/NathanKanaeru/samp-rust/releases/tag/v0.8.1) — repo server privat.
+Paket server Fase 8 (Linux x86_64 + Windows + 53 .inc): [samp-server-rust v0.8.1](https://github.com/EvilNathan/samp-rust/releases/tag/v0.8.1) — repo server privat.
