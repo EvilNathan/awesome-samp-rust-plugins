@@ -93,4 +93,4 @@ daftar pengelompokan.
 
 ## Release server
 
-Paket server Fase 8 (Linux x86_64 + Windows + 53 .inc): [samp-server-rust v0.8.1](https://github.com/EvilNathan/samp-rust/releases/tag/v0.8.1) — repo server privat.
+Paket server (Linux x86_64 + Windows + pawncc-rs + 54 .inc, 51 plugin): [samp-server-rust v0.8.2](https://github.com/EvilNathan/samp-rust/releases/tag/v0.8.2) — repo server privat.
